@@ -23,7 +23,14 @@
 <main>
 
 <section class="hero">
-    <img src="images/banner.jpeg" alt="Football coach training players">
+    <div id="bannerContainer">
+        <img src="images/banner.jpeg" alt="Football coach training players">
+
+        <div id="bannerText" class="hidden">
+            <h2>Welcome to Coach John’s Academy</h2>
+            <p>Train hard. Play smart. Improve every day.</p>
+        </div>
+    </div>
 </section>
 
 <section id="about">
@@ -49,6 +56,25 @@
 
     <p>Phone: 0712345678</p>
     <p>Email: coach@email.com</p>
+
+    <hr>
+
+    <h3>Send a Message</h3>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <br><br>
+
+        <input type="email" id="email" placeholder="Your Email">
+        <br><br>
+
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <br><br>
+
+        <button type="submit">Send</button>
+    </form>
+
+    <p id="formFeedback"></p>
 </section>
 
 </main>
